@@ -1,0 +1,1 @@
+print ("Hello Frindz !! Kaise hoo !! Hope all good")

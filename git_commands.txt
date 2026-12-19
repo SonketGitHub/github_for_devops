@@ -5,3 +5,10 @@ git rm --cached testing.py
 git commit -m "add testing file"                                                                                 
 git restore testing.py 
 Remove-Item testing.py
+git remote add origin https://github.com/SonketGitHub/github_for_devops.git                                     
+git remote -v                                                                                                   
+git remote set-url origin https://********@github.com/SonketGitHub/github_for...
+git remote -v                                                                                                   
+git push origin master
+--- Super ---
+Newly added !!

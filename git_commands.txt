@@ -1,0 +1,7 @@
+git init 
+git status 
+git add testing.py 
+git rm --cached testing.py 
+git commit -m "add testing file"                                                                                 
+git restore testing.py 
+Remove-Item testing.py
